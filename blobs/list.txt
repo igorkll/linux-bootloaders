@@ -1,0 +1,2 @@
+the list of where the files were extracted from:
+u-boot-sunxi-with-spl.bin - http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-Zero-3.html (Orange Pi OS)
