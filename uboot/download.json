@@ -6,5 +6,15 @@
 
         "git_url": "https://github.com/armbian/build",
         "git_checkout": "v26.11.0-trunk.133"
+    },
+    {
+        "type": "gitclone",
+        "name": "trusted_firmware_a",
+        "export": false,
+
+        "git_url": "https://git.trustedfirmware.org/TF-A/trusted-firmware-a.git",
+        "git_checkout": "v2.16.0",
+
+        "init_submodules": true
     }
 ]

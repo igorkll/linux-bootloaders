@@ -6,8 +6,32 @@
 
         "git_url": "https://github.com/u-boot/u-boot",
         "git_checkout": "v2026.10"
-    }
+    },
+    {
+        "type": "patches",
+        "name": "uboot_sunxi64_patched",
+        "export": false,
 
+        "source": "uboot_sunxi64_source",
 
+        "patches_dirs": [
+            "armbian/patch/u-boot/v2026.10-sunxi64"
+        ]
+    },
+    {
+        "type": "execute-commands",
+        "name": "trusted_firmware_a_build",
+        "export": false,
+
+        "source": "trusted_firmware_a",
+
+        "commands": [
+            "make CROSS_COMPILE=aarch64-linux-gnu- PLAT=sun50i_h616 DEBUG=0 bl31"
+        ]
+    },
+
+    // --------------------------------- orange pi zero 3
+
+    
 
 ]
