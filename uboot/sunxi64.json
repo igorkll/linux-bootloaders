@@ -32,6 +32,20 @@
 
     // --------------------------------- orange pi zero 3
 
-    
+    {
+        "type": "kernel",
+        "name": "uboot_sunxi64_build",
+        "export": false,
+
+        "kernel_source_item": "uboot_sunxi64_patched",
+
+        "kernel_output_file": "bzImage",
+
+        "defconfig": "orangepi_zero3_defconfig",
+
+        "kernel_config_disable_default_changes": true,
+        "no_modules_prepare": true,
+        "custom_arch_arg": "arm"
+    }
 
 ]
