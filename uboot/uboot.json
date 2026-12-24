@@ -1,0 +1,22 @@
+{
+    "architectures": [
+        "arm64"
+    ],
+
+    "builditems": [
+        {
+            "type": "include",
+            "file": "download.json"
+        },
+        {
+            "build-if-no-filters-or-one-filter-exists": ["sunxi64"],
+
+            "architectures": [
+                "arm64"
+            ],
+
+            "type": "include",
+            "file": "sunxi64.json"
+        }
+    ]
+}
