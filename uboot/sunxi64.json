@@ -33,13 +33,14 @@
     // --------------------------------- orange pi zero 3
 
     {
+        "forkbase": true,
         "type": "kernel",
-        "name": "uboot_sunxi64_build",
-        "export": false,
+        "name": "uboot_opi_zero3_default.bin",
+        "export": true,
 
         "kernel_source_item": "uboot_sunxi64_patched",
 
-        "kernel_output_file": "bzImage",
+        "kernel_output_file": "u-boot-sunxi-with-spl.bin",
 
         "envmod_resolve": {
             "BL31": "trusted_firmware_a_build/build/sun50i_h616/release/bl31.bin"
@@ -50,6 +51,29 @@
         "kernel_config_disable_default_changes": true,
         "no_modules_prepare": true,
         "custom_arch_arg": "arm"
+    },
+    {
+        "fork": true,
+        "name": "uboot_opi_zero3_custom.bin",
+        "kernel_config_changes_files": [
+            "custom.txt"
+        ]
+    },
+    {
+        "fork": true,
+        "name": "uboot_opi_zero3_fast.bin",
+        "kernel_config_changes_files": [
+            "custom.txt",
+            "fast.txt"
+        ]
+    },
+    {
+        "fork": true,
+        "name": "uboot_opi_zero3_nodebug.bin",
+        "kernel_config_changes_files": [
+            "custom.txt",
+            "fast.txt",
+            "nodebug.txt"
+        ]
     }
-
 ]
