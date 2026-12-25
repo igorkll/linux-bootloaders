@@ -1,3 +1,0 @@
-the list of where the files were extracted from:
-u-boot-sunxi-with-spl.bin - http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-Zero-3.html (Orange Pi OS)
-u-boot-sunxi-with-spl-armbian.bin - armbian build https://github.com/armbian/build/releases#release-v26.11.0-trunk.22 (./compile.sh uboot BOARD=orangepizero3 BRANCH=current)
