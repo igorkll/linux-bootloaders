@@ -66,14 +66,5 @@
             "custom.txt",
             "fast.txt"
         ]
-    },
-    {
-        "fork": true,
-        "name": "uboot_opi_zero3_nodebug.bin",
-        "kernel_config_changes_files": [
-            "custom.txt",
-            "fast.txt",
-            "nodebug.txt"
-        ]
     }
 ]
