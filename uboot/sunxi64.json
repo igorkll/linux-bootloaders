@@ -41,6 +41,10 @@
 
         "kernel_output_file": "bzImage",
 
+        "envmod_resolve": {
+            "BL31": "trusted_firmware_a_build/build/sun50i_h616/release/bl31.bin"
+        },
+
         "defconfig": "orangepi_zero3_defconfig",
 
         "kernel_config_disable_default_changes": true,
